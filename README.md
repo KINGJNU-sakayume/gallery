@@ -2,6 +2,15 @@
 
 iPhone 등 모바일 브라우저에서 쓰는 **개인용 움짤(애니메이션 WebP) 서랍**입니다. 파일을 한 번 담아 두면 브라우저 안(IndexedDB)에 남아, 다음부터는 고를 필요 없이 바로 열어 볼 수 있습니다. 빌드 과정 없이 정적 HTML 파일만으로 동작합니다.
 
+## 시작 안내 · Quick start
+
+움짤 몇 장을 담고 한 장을 열어 방향키나 스와이프로 넘겨 보세요. 사이트 데이터를 지우기 전에는 원본을 따로 보관하세요.
+
+Import a few animated images, open one and swipe or use the arrow keys to browse. Keep originals elsewhere before clearing browser storage.
+
+- 관련 파일 · Explore — [`index.html`](index.html)
+- 로컬 실행 · Run locally — `python3 -m http.server 8000 --bind 127.0.0.1`
+
 ## 주요 기능
 
 - **파일 담기** — WebP·GIF·APNG·PNG·AVIF를 여러 장 한꺼번에 담을 수 있고, 드래그 앤 드롭도 지원합니다.
